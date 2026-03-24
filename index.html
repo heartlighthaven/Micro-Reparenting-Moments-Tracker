@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inner Child Reparenting – Micro-Reparenting Moments Tracker</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="page-bg"></div>
+
+  <main class="app-shell">
+    <section class="card">
+      <div class="icon-wrap">
+        <span class="tool-icon">🌙</span>
+      </div>
+
+      <p class="eyebrow">INNER CHILD REPARENTING</p>
+
+      <h1>Micro-Reparenting Moments Tracker</h1>
+
+      <p class="subtitle">
+        Small moments of care create safety over time.
+      </p>
+
+      <div class="intro-block">
+        <h2>Track one small moment from today</h2>
+        <p>
+          Reparenting is not only insight. It is repetition, gentleness, and small
+          corrective experiences that help your nervous system learn safety over time.
+        </p>
+      </div>
+
+      <div class="date-row">
+        <div class="date-card">
+          <p class="date-label">Today’s date</p>
+          <p id="todayDate" class="date-value">—</p>
+        </div>
+      </div>
+
+      <div class="tracker-section">
+        <div class="entry-block">
+          <div class="entry-head">
+            <span class="entry-number">1</span>
+            <div>
+              <h3>When did I notice my younger self today?</h3>
+              <p>What moment activated tenderness, fear, shame, or a need for care?</p>
+            </div>
+          </div>
+
+          <textarea
+            id="noticeText"
+            placeholder="Example: I noticed my younger self when I felt anxious after someone took a long time to reply."
+          ></textarea>
+        </div>
+
+        <div class="entry-block">
+          <div class="entry-head">
+            <span class="entry-number">2</span>
+            <div>
+              <h3>What did they need in that moment?</h3>
+              <p>What would have helped that younger part of you feel safer or more supported?</p>
+            </div>
+          </div>
+
+          <textarea
+            id="needText"
+            placeholder="Example: They needed reassurance, softness, and a reminder that uncertainty does not mean abandonment."
+          ></textarea>
+        </div>
+
+        <div class="entry-block">
+          <div class="entry-head">
+            <span class="entry-number">3</span>
+            <div>
+              <h3>How did I respond differently?</h3>
+              <p>What did you do this time that felt more grounded, gentle, or adult?</p>
+            </div>
+          </div>
+
+          <textarea
+            id="responseText"
+            placeholder="Example: I paused, took a few breaths, and reminded myself that I did not need to spiral or chase for reassurance."
+          ></textarea>
+        </div>
+
+        <div class="entry-block">
+          <div class="entry-head">
+            <span class="entry-number">4</span>
+            <div>
+              <h3>What did that feel like?</h3>
+              <p>What changed inside you when you responded with more care?</p>
+            </div>
+          </div>
+
+          <textarea
+            id="feelingText"
+            placeholder="Example: It felt calming. I still felt tender, but I also felt more present and less alone with myself."
+          ></textarea>
+        </div>
+      </div>
+
+      <div class="moment-preview">
+        <h2>Today’s Reparenting Moment</h2>
+
+        <div id="momentContent" class="moment-content">
+          <p><strong>When I noticed my younger self:</strong> I noticed my younger self when I felt anxious after someone took a long time to reply.</p>
+          <p><strong>What they needed:</strong> They needed reassurance, softness, and a reminder that uncertainty does not mean abandonment.</p>
+          <p><strong>How I responded differently:</strong> I paused, took a few breaths, and reminded myself that I did not need to spiral or chase for reassurance.</p>
+          <p><strong>What that felt like:</strong> It felt calming. I still felt tender, but I also felt more present and less alone with myself.</p>
+        </div>
+
+        <div class="reminder-box">
+          <p class="reminder-label">Today’s reminder</p>
+          <p id="reminderText" class="reminder-text">
+            Small moments of safety count.
+          </p>
+        </div>
+      </div>
+
+      <div class="actions">
+        <button id="fillExampleBtn" class="action-btn secondary" type="button">Use example</button>
+        <button id="clearBtn" class="action-btn ghost" type="button">Clear entry</button>
+        <button id="copyBtn" class="action-btn primary" type="button">Copy today’s entry</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="./script.js"></script>
+</body>
+</html>
